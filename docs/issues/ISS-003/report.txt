@@ -1,0 +1,4 @@
+Context: User report relayed by the project lead. The document is a read-only engineering table in the viewer.
+Expected: Keep short work-package identifiers together and give the prose columns enough width to read.
+The user reported that WP-01 through WP-06 wrap and the table columns look cramped.
+The reported issue concerns the rendered layout. No clipboard corruption was observed.

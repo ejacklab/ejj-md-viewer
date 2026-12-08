@@ -45,6 +45,11 @@ pre{max-width:100%;overflow:auto;padding:.9rem 1rem;background:var(--pale);borde
 .frontmatter h2{font:650 .8rem/1.4 "Inter",sans-serif;letter-spacing:.04em;margin:0;color:var(--accent)}
 .frontmatter pre{margin:.5rem 0 0;border:0;padding:0;background:transparent}
 .markdown-body table{display:block;max-width:100%;overflow:auto;border-collapse:collapse;font-size:.94rem;margin:1.25rem 0}
+/* Top-level tables can use the reader panel while prose keeps its 78ch measure. */
+#rendered-view{container-type:inline-size}
+.markdown-body > table{width:max-content;max-width:100cqi}
+.markdown-body table{overflow-wrap:normal}
+.markdown-body :is(th,td){min-width:calc(6ch + 1.8rem)}
 th,td{border-bottom:1px solid var(--line);vertical-align:top;padding:.55rem .9rem;text-align:left}
 th{background:var(--pale)}
 .markdown-body iframe{display:block;width:100%;max-width:100%;border:1px solid var(--line);border-radius:5px}

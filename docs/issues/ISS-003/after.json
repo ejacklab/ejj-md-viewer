@@ -1,0 +1,198 @@
+{
+  "browser": "158.0.8127.0",
+  "fixture_sha256": "9c56693f8d4d80ceac225c5a88ef3eb8e1095819f859d60e1dea1af5441efd2d",
+  "desktop": {
+    "pageWidth": 1440,
+    "availableWidth": 971,
+    "tableWidth": 971,
+    "firstRowCellWidths": [
+      79,
+      117.6,
+      278.2,
+      255.5,
+      138.3,
+      102.4
+    ],
+    "rows": [
+      {
+        "id": "WP-01",
+        "lines": [
+          1,
+          2,
+          3,
+          3,
+          1,
+          2
+        ],
+        "height": 96.6
+      },
+      {
+        "id": "WP-02",
+        "lines": [
+          1,
+          2,
+          3,
+          2,
+          1,
+          2
+        ],
+        "height": 96.6
+      },
+      {
+        "id": "WP-03",
+        "lines": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "height": 70.6
+      },
+      {
+        "id": "WP-04",
+        "lines": [
+          1,
+          1,
+          2,
+          3,
+          2,
+          2
+        ],
+        "height": 96.6
+      },
+      {
+        "id": "WP-05",
+        "lines": [
+          1,
+          1,
+          2,
+          3,
+          2,
+          2
+        ],
+        "height": 96.6
+      },
+      {
+        "id": "WP-06",
+        "lines": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "height": 70.6
+      }
+    ],
+    "localScrollDistance": 0,
+    "singleRowClipboard": "WP-03\tFile input\tSelect a local file with a Unicode name and Windows line endings.\tShow the file name and preserve all original lines.\tFile check\tInput team",
+    "singleRowMatchesFixture": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "clipboard": "\nID\tWork package\tOperating condition\tExpected result\tEvidence\tOwner\nWP-01\tDocument reader\tOpen a second engineering document after the first document has finished loading.\tDisplay the complete document and preserve the original source text.\tBrowser check\tReader team\nWP-02\tDiagram renderer\tLoad a document with an incomplete diagram and two complete paragraphs.\tKeep both paragraphs visible and show the original diagram source.\tRendering log\tGraphics team\nWP-03\tFile input\tSelect a local file with a Unicode name and Windows line endings.\tShow the file name and preserve all original lines.\tFile check\tInput team\nWP-04\tTable layout\tOpen the work package table on a wide desktop display.\tGive the table the available reading width and keep reference IDs together.\tLayout measurement\tInterface team\nWP-05\tSource view\tSelect the source view after the document loads.\tShow the complete source with the same characters and line endings.\tSource comparison\tReader team\nWP-06\tLocal processing\tRead a document that contains a remote image reference.\tKeep the reference visible and prevent a network request.\tNetwork receipt\tSecurity team",
+    "clipboardMatchesFixture": true,
+    "sourceMatchesFixture": true
+  },
+  "mobile": {
+    "pageWidth": 375,
+    "availableWidth": 339.8,
+    "tableWidth": 339.8,
+    "firstRowCellWidths": [
+      79,
+      101.5,
+      109,
+      104.8,
+      120.7,
+      88.9
+    ],
+    "rows": [
+      {
+        "id": "WP-01",
+        "lines": [
+          1,
+          2,
+          9,
+          8,
+          2,
+          2
+        ],
+        "height": 252.7
+      },
+      {
+        "id": "WP-02",
+        "lines": [
+          1,
+          2,
+          8,
+          7,
+          2,
+          2
+        ],
+        "height": 226.7
+      },
+      {
+        "id": "WP-03",
+        "lines": [
+          1,
+          1,
+          8,
+          6,
+          1,
+          2
+        ],
+        "height": 226.7
+      },
+      {
+        "id": "WP-04",
+        "lines": [
+          1,
+          2,
+          7,
+          9,
+          2,
+          2
+        ],
+        "height": 252.7
+      },
+      {
+        "id": "WP-05",
+        "lines": [
+          1,
+          2,
+          5,
+          7,
+          2,
+          2
+        ],
+        "height": 200.7
+      },
+      {
+        "id": "WP-06",
+        "lines": [
+          1,
+          2,
+          7,
+          6,
+          2,
+          2
+        ],
+        "height": 200.7
+      }
+    ],
+    "localScrollDistance": 264,
+    "singleRowClipboard": "WP-03\tFile input\tSelect a local file with a Unicode name and Windows line endings.\tShow the file name and preserve all original lines.\tFile check\tInput team",
+    "singleRowMatchesFixture": true,
+    "viewport": [
+      375,
+      812
+    ],
+    "clipboard": "\nID\tWork package\tOperating condition\tExpected result\tEvidence\tOwner\nWP-01\tDocument reader\tOpen a second engineering document after the first document has finished loading.\tDisplay the complete document and preserve the original source text.\tBrowser check\tReader team\nWP-02\tDiagram renderer\tLoad a document with an incomplete diagram and two complete paragraphs.\tKeep both paragraphs visible and show the original diagram source.\tRendering log\tGraphics team\nWP-03\tFile input\tSelect a local file with a Unicode name and Windows line endings.\tShow the file name and preserve all original lines.\tFile check\tInput team\nWP-04\tTable layout\tOpen the work package table on a wide desktop display.\tGive the table the available reading width and keep reference IDs together.\tLayout measurement\tInterface team\nWP-05\tSource view\tSelect the source view after the document loads.\tShow the complete source with the same characters and line endings.\tSource comparison\tReader team\nWP-06\tLocal processing\tRead a document that contains a remote image reference.\tKeep the reference visible and prevent a network request.\tNetwork receipt\tSecurity team",
+    "clipboardMatchesFixture": true,
+    "sourceMatchesFixture": true
+  }
+}

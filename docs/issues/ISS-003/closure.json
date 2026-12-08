@@ -1,0 +1,73 @@
+{
+  "status": "corrected",
+  "product_change": "style.css",
+  "baseline": "before.json",
+  "result": "after.json",
+  "prose_and_controls": "controls-and-prose.json",
+  "unit_passed": 9,
+  "browser_regression": [
+    {
+      "name": "AC01",
+      "case": "complete",
+      "outcome": "PASS",
+      "seconds": 0.18,
+      "page_errors": []
+    },
+    {
+      "name": "AC02",
+      "case": "diagram",
+      "outcome": "PASS",
+      "seconds": 0.87,
+      "page_errors": []
+    },
+    {
+      "name": "AC03",
+      "case": "pasted",
+      "outcome": "PASS",
+      "seconds": 0.21,
+      "page_errors": []
+    },
+    {
+      "name": "AC04",
+      "case": "incomplete",
+      "outcome": "PASS",
+      "seconds": 0.15,
+      "page_errors": []
+    },
+    {
+      "name": "AC05",
+      "case": "malformed",
+      "outcome": "PASS",
+      "seconds": 0.44,
+      "page_errors": []
+    },
+    {
+      "name": "AC06",
+      "case": "large",
+      "outcome": "PASS",
+      "seconds": 0.35,
+      "page_errors": []
+    },
+    {
+      "name": "AC07",
+      "case": "inert",
+      "outcome": "PASS",
+      "measurements": {
+        "requests_after_file_selection": 0,
+        "non_read_requests": 0
+      },
+      "seconds": 0.15,
+      "page_errors": []
+    },
+    {
+      "name": "AC08",
+      "case": "mobile",
+      "outcome": "PASS",
+      "seconds": 0.17,
+      "page_errors": []
+    }
+  ],
+  "limitations": [
+    "Chromium only. Wide tables scroll inside the table on small screens."
+  ]
+}

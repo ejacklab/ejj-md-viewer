@@ -1,0 +1,93 @@
+{
+  "observation": [
+    {
+      "text": "The user reported that WP-01 through WP-06 wrap and the table columns look cramped.",
+      "kind": "fact",
+      "refs": [
+        "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L3"
+      ]
+    },
+    {
+      "text": "The reported issue concerns the rendered layout. No clipboard corruption was observed.",
+      "kind": "fact",
+      "refs": [
+        "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L4"
+      ]
+    },
+    {
+      "text": "At 1440 px all six IDs used two lines. The table used 694.1 of 971 available pixels. The desktop screenshot shows the first ID split between WP and -01.",
+      "kind": "fact",
+      "refs": [
+        "before-desktop.png@sha256:f3b9566770452a0dc5eb5a2df397dbfd93ed1855de212e4d535255cad8be957f#frame=0",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/rows",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/tableWidth",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/availableWidth"
+      ]
+    },
+    {
+      "text": "At 375 px all six IDs used four lines. The mobile screenshot shows the first ID split into W, P-, 0 and 1.",
+      "kind": "fact",
+      "refs": [
+        "before-mobile.png@sha256:8ddc75cd87cee01de544c50a62922a74eb494880707d1a3088645bcc9a6b7651#frame=0",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/mobile/rows"
+      ]
+    },
+    {
+      "text": "Both runs preserved the source and the copied table cells.",
+      "kind": "fact",
+      "refs": [
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/sourceMatchesFixture",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/clipboardMatchesFixture",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/mobile/sourceMatchesFixture",
+        "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/mobile/clipboardMatchesFixture"
+      ]
+    }
+  ],
+  "expected_behavior": [
+    {
+      "text": "Expected: Keep short work-package identifiers together and give the prose columns enough width to read.",
+      "kind": "fact",
+      "refs": [
+        "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L2"
+      ]
+    }
+  ],
+  "deviation": [
+    {
+      "text": "The layout reported for the work-package table separates short identifiers across lines and makes adjacent text difficult to read.",
+      "kind": "interpretation",
+      "refs": [
+        "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L2",
+        "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L3",
+        "before-desktop.png@sha256:f3b9566770452a0dc5eb5a2df397dbfd93ed1855de212e4d535255cad8be957f#frame=0",
+        "before-mobile.png@sha256:8ddc75cd87cee01de544c50a62922a74eb494880707d1a3088645bcc9a6b7651#frame=0"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "text": "Context: User report relayed by the project lead. The document is a read-only engineering table in the viewer.",
+      "kind": "fact",
+      "refs": [
+        "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L1"
+      ]
+    }
+  ],
+  "evidence_references": [
+    "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L1",
+    "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L2",
+    "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L3",
+    "report.txt@sha256:f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b#L4",
+    "before-desktop.png@sha256:f3b9566770452a0dc5eb5a2df397dbfd93ed1855de212e4d535255cad8be957f#frame=0",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/rows",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/tableWidth",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/availableWidth",
+    "before-mobile.png@sha256:8ddc75cd87cee01de544c50a62922a74eb494880707d1a3088645bcc9a6b7651#frame=0",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/mobile/rows",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/sourceMatchesFixture",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/desktop/clipboardMatchesFixture",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/mobile/sourceMatchesFixture",
+    "before.json@sha256:a6f011e005a934fb9cfcb25dd3e005e2ce82eddee5e7a0ee2ef5e6583a547a81#/mobile/clipboardMatchesFixture"
+  ],
+  "status": "deviation identified"
+}

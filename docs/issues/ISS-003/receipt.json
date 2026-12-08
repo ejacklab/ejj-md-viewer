@@ -1,0 +1,30 @@
+{
+  "status_at_capture": "open",
+  "extractions": [
+    {
+      "script": "identify-issue/scripts/extract_text.py",
+      "script_sha256": "9ea347c895bffabc741cfa92a3b4971802bb4595126e31f0c48dd555dd32026a",
+      "input": "report.txt",
+      "input_sha256": "f56d96feadb8d30d5980c69f6e6512c8ac9eefe2459fa830dbacade98c85b33b",
+      "exit_status": 0,
+      "stdout_json": "report-extraction.json",
+      "status_at_capture": "open"
+    },
+    {
+      "script": "identify-issue/scripts/extract_visual.py",
+      "script_sha256": "1871ef04b87a5a7646c7f5ae7d006f8f1e020141007f5c2be73ad384ef86f3e0",
+      "input": "before-desktop.png",
+      "input_sha256": "f3b9566770452a0dc5eb5a2df397dbfd93ed1855de212e4d535255cad8be957f",
+      "exit_status": 0,
+      "stdout_json": "desktop-extraction.json"
+    },
+    {
+      "script": "identify-issue/scripts/extract_visual.py",
+      "script_sha256": "1871ef04b87a5a7646c7f5ae7d006f8f1e020141007f5c2be73ad384ef86f3e0",
+      "input": "before-mobile.png",
+      "input_sha256": "8ddc75cd87cee01de544c50a62922a74eb494880707d1a3088645bcc9a6b7651",
+      "exit_status": 0,
+      "stdout_json": "mobile-extraction.json"
+    }
+  ]
+}
