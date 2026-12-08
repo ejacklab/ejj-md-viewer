@@ -1,0 +1,33 @@
+{
+  "implementation_commit": "8d554c0158a0770bc748f29a403d43a13a689f66",
+  "implementation_tree": "c1269ff2859d54488019870528f736afaa2c5624",
+  "local_verified_commit": "4876d6705eeb86d8e49e9b31768cdf5c91e968e8",
+  "run_url": "https://github.com/ejacklab/ejj-md-viewer/actions/runs/48090365349",
+  "jobs": [
+    {
+      "id": 147562030378,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 147562167213,
+      "name": "deploy",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "browser": {
+    "url": "https://ejacklab.github.io/ejj-md-viewer/",
+    "title": "EJJ-MD Viewer",
+    "method": "Interactive public browser session",
+    "input": "Pasted document with front matter id viewer.live-check, heading Deployment verification, a Mermaid block, and a final newline.",
+    "observed": [
+      "The rendered view displayed the heading and separate front matter.",
+      "The diagram frame displayed Open file and Read locally.",
+      "The source text equaled the complete pasted input, including its final newline.",
+      "The rendered view opened again after the source check."
+    ],
+    "outcome": "PASS"
+  }
+}

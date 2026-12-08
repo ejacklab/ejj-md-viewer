@@ -8,6 +8,8 @@ checks: []
 ---
 # EJJ-MD Viewer
 
+[Open the viewer](https://ejacklab.github.io/ejj-md-viewer/).
+
 Open a UTF-8 Markdown file or paste its text. Select Rendered to read the document. Select Source to inspect the original text. The viewer keeps the input in browser memory.
 
 ## Start the viewer

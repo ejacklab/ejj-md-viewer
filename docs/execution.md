@@ -20,8 +20,8 @@ checks:
 | W05 | Created the local file and paste controls, source and rendered views, and diagram component. | app.js, renderer.js, diagram.js |
 | W06 | Nine unit checks passed. Eight browser cases passed against the working directory. The same eight cases passed against the packaged site at /ejj-md-viewer/. | evidence/unit.txt, evidence/browser-local.json, evidence/browser-package.json |
 | W07 | The independent reviewer checked the source and ran a separate browser session. The built-in guide failed a format rule. The correction passed a separate check. | review.md, issues/guide, evidence/reviewer-browser.json |
-| W08 | Prepared the Pages workflow and verified the local static artifact. GitHub reported the requested repository name was available. Automatic approval review rejected repository creation because source visibility and creation authority were unspecified. Public deployment is pending. | .github/workflows/pages.yml, evidence/site-sha256.json, issues/access |
-| W09 | Packaged the source, tests, and evidence for delivery. The public site returned the GitHub Pages 404 screen during the baseline check. | README.md and this record |
+| W08 | Published the verified implementation to the public repository after the owner approved public visibility. The remote Git tree matched the local tree. The build and deploy jobs passed. | evidence/deployment.json, evidence/site-sha256.json, issues/access/closure.json |
+| W09 | Opened the public site in a browser. The pasted document rendered. The diagram showed both labels. Source showed the full input, including its final newline. | evidence/deployment.json and README.md |
 
 ## Limits of verification
 
