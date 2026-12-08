@@ -1,0 +1,10 @@
+{
+  "name": "W07 guide format",
+  "input": "app.js sample document, lines 35,36",
+  "outcome": "FAIL",
+  "expected": "SPEC.md at b243bea8ebf3da98cb01fb5d4fe59a7dbb1bde29: Do not use Markdown strong emphasis (bold) in the document body.",
+  "actual": [
+    "'1. Select **Source** to see the complete document.',",
+    "'2. Select **Rendered** to return to the reader.',"
+  ]
+}

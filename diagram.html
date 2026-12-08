@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Mermaid diagram</title>
+<style>
+html, body { margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+#diagram { width: 100%; }
+#diagram svg { display: block; margin-inline: auto; height: auto; }
+</style>
+<script defer src="./vendor/mermaid.min.js"></script>
+<script defer src="./diagram.js"></script>
+</head>
+<body><div id="diagram" inert></div></body>
+</html>

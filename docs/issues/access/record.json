@@ -1,0 +1,63 @@
+{
+  "observation": [
+    {
+      "text": "GitHub get_repo: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+      "kind": "fact",
+      "refs": [
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L3"
+      ]
+    },
+    {
+      "text": "GitHub search_branches: InvalidInputException: Repository not found: ejacklab/ejj-md-viewer",
+      "kind": "fact",
+      "refs": [
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L4"
+      ]
+    },
+    {
+      "text": "GitHub new repository form: owner ejacklab selected. The page displayed “ejj-md-viewer  is available.”",
+      "kind": "fact",
+      "refs": [
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L5"
+      ]
+    }
+  ],
+  "expected_behavior": [
+    {
+      "text": "Expected: W01 specifies “Read the authoritative specifications, recover accepted requirements and inspect the target repository.”",
+      "kind": "fact",
+      "refs": [
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L2"
+      ]
+    }
+  ],
+  "deviation": [
+    {
+      "text": "The named repository could not be inspected with the designated account during W01.",
+      "kind": "interpretation",
+      "refs": [
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L1",
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L2",
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L3",
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L4"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "text": "Context: Initial W01 repository inspection with connected GitHub account 661818yijack. Target ejacklab/ejj-md-viewer.",
+      "kind": "fact",
+      "refs": [
+        "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L1"
+      ]
+    }
+  ],
+  "evidence_references": [
+    "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L1",
+    "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L2",
+    "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L3",
+    "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L4",
+    "observation.txt@sha256:e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433#L5"
+  ],
+  "status": "deviation identified"
+}

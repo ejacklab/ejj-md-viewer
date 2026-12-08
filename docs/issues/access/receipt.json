@@ -1,0 +1,10 @@
+{
+  "script": "identify-issue/scripts/extract_text.py",
+  "script_sha256": "9ea347c895bffabc741cfa92a3b4971802bb4595126e31f0c48dd555dd32026a",
+  "input": "observation.txt",
+  "input_sha256": "e28ba33e554fdfe9ebd9dd7a2fc65a1e885d446954f144e3407abc7cd67c6433",
+  "exit_status": 0,
+  "stdout_json": "extraction.json",
+  "stderr": "",
+  "resolution_at_capture": "unresolved"
+}

@@ -1,0 +1,17 @@
+✔ empty document (1.433491ms)
+✔ normal block (0.173611ms)
+✔ empty block (0.109634ms)
+✔ closing delimiter at end (0.127621ms)
+✔ initial BOM and CRLF (0.128813ms)
+✔ unclosed block (0.118828ms)
+✔ later horizontal rule (0.141793ms)
+✔ indented delimiter (0.083275ms)
+✔ metadata remains verbatim (0.121262ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 117.788886

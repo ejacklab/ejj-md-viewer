@@ -1,0 +1,6 @@
+Context: Initial W01 repository inspection with connected GitHub account 661818yijack. Target ejacklab/ejj-md-viewer.
+Expected: W01 specifies “Read the authoritative specifications, recover accepted requirements and inspect the target repository.”
+GitHub get_repo: GitHub API error 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#get-a-repository","status":"404"}
+GitHub search_branches: InvalidInputException: Repository not found: ejacklab/ejj-md-viewer
+GitHub new repository form: owner ejacklab selected. The page displayed “ejj-md-viewer  is available.”
+GitHub Pages target: There isn't a GitHub Pages site here.

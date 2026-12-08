@@ -1,0 +1,8 @@
+{
+  "state": "corrected",
+  "extractor": "scripts/extract_tests.py",
+  "input": "observed.json",
+  "extractor_exit_code": 0,
+  "verification": "Independent Chromium read of the built-in guide source. No strong-emphasis markers found. Header passes the pinned format schema.",
+  "browser_receipt": "../../evidence/reviewer-browser.json"
+}

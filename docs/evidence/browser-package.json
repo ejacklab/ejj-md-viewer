@@ -1,0 +1,62 @@
+{
+  "browser": "158.0.8127.0",
+  "url": "http://127.0.0.1:35885/ejj-md-viewer/",
+  "cases": [
+    {
+      "name": "AC01",
+      "case": "complete",
+      "outcome": "PASS",
+      "seconds": 0.17,
+      "page_errors": []
+    },
+    {
+      "name": "AC02",
+      "case": "diagram",
+      "outcome": "PASS",
+      "seconds": 0.9,
+      "page_errors": []
+    },
+    {
+      "name": "AC03",
+      "case": "pasted",
+      "outcome": "PASS",
+      "seconds": 0.27,
+      "page_errors": []
+    },
+    {
+      "name": "AC04",
+      "case": "incomplete",
+      "outcome": "PASS",
+      "seconds": 0.17,
+      "page_errors": []
+    },
+    {
+      "name": "AC05",
+      "case": "malformed",
+      "outcome": "PASS",
+      "seconds": 0.99,
+      "page_errors": []
+    },
+    {
+      "name": "AC06",
+      "case": "large",
+      "outcome": "PASS",
+      "seconds": 0.28,
+      "page_errors": []
+    },
+    {
+      "name": "AC07",
+      "case": "inert",
+      "outcome": "PASS",
+      "seconds": 0.1,
+      "page_errors": []
+    },
+    {
+      "name": "AC08",
+      "case": "mobile",
+      "outcome": "PASS",
+      "seconds": 0.17,
+      "page_errors": []
+    }
+  ]
+}
